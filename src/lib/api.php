@@ -15,7 +15,7 @@ declare(strict_types=1);
  * For production, read this from the environment instead of hardcoding:
  *     define('API_BASE_URL', getenv('API_BASE_URL') ?: 'http://127.0.0.1:3002');
  */
-const API_BASE_URL = 'http://127.0.0.1:3002/api/vaf5e681-dev';
+const API_BASE_URL = 'http://127.0.0.1:3002/api/v3f82243-dev';
 
 /**
  * Send an HTTP request to the Rust backend and return a structured result.

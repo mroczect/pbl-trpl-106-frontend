@@ -21,6 +21,10 @@ $routes = [
     'customer/contact-agent' => ['file' => 'customer/contact-agent.php', 'layout' => 'customer'],
     'customer/reminder' => ['file' => 'customer/reminder.php', 'layout' => 'customer'],
 
+    'company/create' => ['file' => 'company/create.php', 'layout' => 'customer'],
+    'company/dashboard' => ['file' => 'company/dashboard.php', 'layout' => 'customer'],
+    'company/browse' => ['file' => 'company/browse.php', 'layout' => 'customer'],
+
     'agent/dashboard' => ['file' => 'agent/dashboard.php', 'layout' => 'agent'],
     'agent/orders' => ['file' => 'agent/orders.php', 'layout' => 'agent'],
     'agent/products' => ['file' => 'agent/products.php', 'layout' => 'agent'],
@@ -30,6 +34,7 @@ $routes = [
     'admin/dashboard' => ['file' => 'admin/dashboard.php', 'layout' => 'admin'],
     'admin/customers' => ['file' => 'admin/customers.php', 'layout' => 'admin'],
     'admin/agents' => ['file' => 'admin/agents.php', 'layout' => 'admin'],
+    'admin/companies' => ['file' => 'admin/companies.php', 'layout' => 'admin'],
 ];
 
 $page = $_GET['page'] ?? $_POST['page'] ?? 'home';
@@ -113,8 +118,8 @@ $renderFlash = function () use ($flash) {
         return;
     }
     echo '<div class="notification" role="status" aria-live="polite">'
-       . htmlspecialchars($flash, ENT_QUOTES, 'UTF-8')
-       . '</div>';
+        . htmlspecialchars($flash, ENT_QUOTES, 'UTF-8')
+        . '</div>';
 };
 
 if ($isDashboard) {

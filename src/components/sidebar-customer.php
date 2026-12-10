@@ -9,6 +9,9 @@ $items = [
     ['customer/history',       'Riwayat'],
     ['customer/reminder',      'Reminder'],
     ['customer/contact-agent', 'Hubungi Agent'],
+    ['company/browse',         'Cari Perusahaan'], // BARU
+    ['company/create',         'Buat Perusahaan'], // BARU
+    ['company/dashboard',      'Dashboard Perusahaan'], // BARU
 ];
 ?>
 <aside class="app-sidebar" aria-label="Menu Konsumen">
@@ -19,7 +22,7 @@ $items = [
                 <?php $active = $currentPage === $page; ?>
                 <li>
                     <a href="/index.php?page=<?= htmlspecialchars($page, ENT_QUOTES, 'UTF-8') ?>"
-                       <?= $active ? 'aria-current="page"' : '' ?>>
+                        <?= $active ? 'aria-current="page"' : '' ?>>
                         <?= htmlspecialchars($label, ENT_QUOTES, 'UTF-8') ?>
                     </a>
                 </li>

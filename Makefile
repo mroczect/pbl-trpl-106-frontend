@@ -7,7 +7,7 @@ HEAD       ?= head
 GIT        ?= git
 
 HOST       ?= localhost
-PORT       ?= 8000
+PORT       ?= 8081
 SRC        ?= src
 DIST       ?= dist
 BIN        ?= bin

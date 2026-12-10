@@ -212,7 +212,7 @@ function current_role(): ?string
  *
  * @return void
  */
-function require_login(string $loginUrl = '/login.php'): void
+function require_login(string $loginUrl = '/index.php?page=auth/login'): void
 {
     if (!is_logged_in()) {
         header('Location: ' . $loginUrl);
@@ -240,11 +240,10 @@ function require_login(string $loginUrl = '/login.php'): void
  */
 function require_role(
     array $allowedRoles,
-    string $loginUrl = '/login.php',
-    string $forbiddenUrl = '/403.php'
+    string $loginUrl = '/index.php?page=auth/login',
+    string $forbiddenUrl = '/index.php?page=404'
 ): void {
     require_login($loginUrl);
-
     if (!in_array(current_role(), $allowedRoles, true)) {
         header('Location: ' . $forbiddenUrl);
         exit;
