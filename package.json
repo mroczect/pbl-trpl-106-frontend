@@ -6,7 +6,7 @@
     "css": "tailwindcss -i ./src/assets/css/tailwind.css -o ./src/assets/css/style.css",
     "css:min": "tailwindcss -i ./src/assets/css/tailwind.css -o ./src/assets/css/style.css --minify",
     "css:watch": "tailwindcss -i ./src/assets/css/tailwind.css -o ./src/assets/css/style.css --watch",
-    "serve": "php -S localhost:8000 -t src",
+    "serve": "php -S localhost:8081 -t src",
     "dev": "npm run css && (npm run css:watch & npm run serve)"
   },
   "devDependencies": {

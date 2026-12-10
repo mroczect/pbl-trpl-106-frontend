@@ -2,7 +2,6 @@
 
 require_once __DIR__ . '/lib/auth.php';
 
-
 $routes = [
     'home' => ['file' => 'home.php', 'layout' => 'public'],
     '404' => ['file' => '404.php', 'layout' => 'public'],
